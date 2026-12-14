@@ -15,7 +15,7 @@ namely Example 10.1, Theorem C and Section 12 (the Schwarzschild metric). Compan
 For a Ricci-flat Lorentzian metric $g$ in dimension $n\ge3$, solutions of $\mathrm{Ric}'(g)u = f$ can be singular on the light cone $\Sigma = \{|\xi|_g^2 = 0\}$, and there the meaningful part of their polarization lives in
 
 $$
-Q(\rho) = \operatorname{Ker} b(\rho)/\operatorname{Im} l(\rho), \qquad \dim Q(\rho) = \frac{n(n-3)}{2},
+Q(\rho) = \mathrm{Ker} b(\rho)/\mathrm{Im} l(\rho), \qquad \dim Q(\rho) = \frac{n(n-3)}{2},
 $$
 
 with $l(\rho)\omega = \xi\otimes\omega + \omega\otimes\xi$ (the gauge directions) and $b(\rho)h = hg^{-1}\xi - \frac12\mathrm{Tr}_g(h)\,\xi$ (the Bianchi constraint). For $n = 4$, $Q$ is two-dimensional: the trace-free symmetric tensors on the screen $\xi^\perp/\mathbb R\xi$, i.e. the $+$ and $\times$ polarizations. Theorem C says that this class is transported along the null bicharacteristics.
@@ -30,16 +30,16 @@ For $u = \varepsilon\, w(\langle x,k\rangle)$ on Minkowski space, with $k$ null,
 
 | polarization $\varepsilon$ | $\mathrm{Ric}'(g)u = 0$ | $Bu = 0$ | tidal field $R'_{i0j0}$ |
 |---|---|---|---|
-| $+$ (in $\operatorname{Ker}b$) | yes | yes | $-\frac12 w''\,\varepsilon_{ij}$ |
-| $\times$ (in $\operatorname{Ker}b$) | yes | yes | $-\frac12 w''\,\varepsilon_{ij}$ |
-| $k\otimes\omega + \omega\otimes k$ (in $\operatorname{Im}l$) | yes | yes | **0** |
+| $+$ (in $\mathrm{Ker}b$) | yes | yes | $-\frac12 w''\,\varepsilon_{ij}$ |
+| $\times$ (in $\mathrm{Ker}b$) | yes | yes | $-\frac12 w''\,\varepsilon_{ij}$ |
+| $k\otimes\omega + \omega\otimes k$ (in $\mathrm{Im}l$) | yes | yes | **0** |
 | longitudinal $e_z\otimes e_z$ | no | no | — |
 
 The same holds for oblique $k$ and, for the gauge row, for $u = \alpha_g\omega$ with $\omega$ completely arbitrary. Both the physical and the gauge polarizations solve the equation, but only the first produce curvature:
 
 ![plane rings](figures/plane_rings.png)
 
-*Free particles on a circle in the plane $z = 0$, hit by a Gaussian pulse travelling along $z$ (geodesic deviation $\ddot\xi^i = -R'_{i0j0}\xi^j$, integrated numerically). (a) $+$: stretched along $x$, squeezed along $y$. (b) $\times$: the same rotated by $45°$. (c) Pure gauge: the components of $u$ are just as large, but the ring does not move. This is the quotient by $\operatorname{Im}l$ in $Q = \operatorname{Ker}b/\operatorname{Im}l$.*
+*Free particles on a circle in the plane $z = 0$, hit by a Gaussian pulse travelling along $z$ (geodesic deviation $\ddot\xi^i = -R'_{i0j0}\xi^j$, integrated numerically). (a) $+$: stretched along $x$, squeezed along $y$. (b) $\times$: the same rotated by $45°$. (c) Pure gauge: the components of $u$ are just as large, but the ring does not move. This is the quotient by $\mathrm{Im}l$ in $Q = \mathrm{Ker}b/\mathrm{Im}l$.*
 
 ### The two polarizations of a real source
 
@@ -65,11 +65,11 @@ Axial gravitational perturbations of the Schwarzschild metric with angular numbe
 
 ![rays](figures/rays.png)
 
-*(a) Equatorial null geodesics from a source at $r = 50M$, for several impact parameters: capture ($b < 3\sqrt3\,M$), winding near the photon sphere $r = 3M$ ($b = 5.2M$), deflection. (b) Along each ray the screen basis $(e_\perp, e_\parallel)$ is parallel transported (Remark 11.3(c) conjectures that the Dencker transport of Theorem C is Levi-Civita parallel transport). The transported $e_\parallel$ is compared with the screen vector $e_\parallel^{\rm stat}$ of the static observer at the same point: $e_\parallel = \alpha\, e_\parallel^{\rm stat} + \beta\, k$, with $|\alpha - 1| < 10^{-8}$ on every ray, while $\beta$ grows to $2.5$ for the winding ray. So the transported polarization tensor $e_\parallel\otimes e_\parallel - e_\perp\otimes e_\perp$ differs from the observer's $+$ tensor by $k\otimes\omega + \omega\otimes k$, an element of $\operatorname{Im}l(k)$: its class in $Q$ does not change. A wave polarized $+$ stays $+$, also on rays that wind around the black hole. This extends to non-radial rays the observation of Section 12.3 for radial ones.*
+*(a) Equatorial null geodesics from a source at $r = 50M$, for several impact parameters: capture ($b < 3\sqrt3\,M$), winding near the photon sphere $r = 3M$ ($b = 5.2M$), deflection. (b) Along each ray the screen basis $(e_\perp, e_\parallel)$ is parallel transported (Remark 11.3(c) conjectures that the Dencker transport of Theorem C is Levi-Civita parallel transport). The transported $e_\parallel$ is compared with the screen vector $e_\parallel^{\mathrm{stat}}$ of the static observer at the same point: $e_\parallel = \alpha\, e_\parallel^{\mathrm{stat}} + \beta\, k$, with $|\alpha - 1| < 10^{-8}$ on every ray, while $\beta$ grows to $2.5$ for the winding ray. So the transported polarization tensor $e_\parallel\otimes e_\parallel - e_\perp\otimes e_\perp$ differs from the observer's $+$ tensor by $k\otimes\omega + \omega\otimes k$, an element of $\mathrm{Im}l(k)$: its class in $Q$ does not change. A wave polarized $+$ stays $+$, also on rays that wind around the black hole. This extends to non-radial rays the observation of Section 12.3 for radial ones.*
 
 ## Numerical method
 
-* **Linearized operators:** `sympy`, exactly as written in the paper ((3.1), the Bianchi operator $B = \operatorname{div} - \frac12 d\,\mathrm{Tr}_g$, gauge $\alpha_g\omega = \mathcal L_{\omega^\sharp}g$), plus the linearized Riemann tensor.
+* **Linearized operators:** `sympy`, exactly as written in the paper ((3.1), the Bianchi operator $B = \mathrm{div} - \frac12 d\,\mathrm{Tr}_g$, gauge $\alpha_g\omega = \mathcal L_{\omega^\sharp}g$), plus the linearized Riemann tensor.
 * **Rings:** geodesic deviation with the tidal field evaluated from the symbolic Riemann tensor (`scipy` `solve_ivp`); binary rings from $\xi = \xi_0 + \frac12 h\xi_0$.
 * **Regge–Wheeler:** tortoise coordinate inverted with the Lambert $W$ function. Ringdown: fourth-order finite differences and RK4, $h = 0.05M$, domain $r_*\in[-300M, 500M]$ so that nothing reaches the boundary. Kinks: the three-level scheme at $\Delta t = h$ with the potential averaged over the levels $n\pm1$, which is exact for $V = 0$ and stable for $V\ge 0$ (the explicit version is unstable at $\Delta t = h$).
 * **Geodesics and transport:** Schwarzschild Christoffel symbols in closed form; geodesic and parallel-transport equations integrated together (`solve_ivp`, tolerance $10^{-10}$); $g(k,k)$, $g(k,e)$, $g(e,e)$ are conserved to $10^{-8}$ or better.

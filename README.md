@@ -2,7 +2,7 @@
 
 Simulations illustrating the Lorentzian, four-dimensional part of
 
-> F. Ferri, *Geometric radiation: polarization of singularities for the linearized Ricci and scalar curvature equations* (preprint)
+> F. Ferri, [*Geometric radiation: polarization of singularities for the linearized Ricci and scalar curvature equations*](https://github.com/kingfede/geomrad) (preprint)
 
 namely Example 10.1, Theorem C and Section 12 (the Schwarzschild metric). Companion of the two-dimensional repository `geometric-radiation-2d`, where no gravitational waves exist.
 
